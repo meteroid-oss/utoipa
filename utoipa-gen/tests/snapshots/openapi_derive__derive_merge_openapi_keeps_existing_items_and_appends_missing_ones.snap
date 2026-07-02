@@ -54,7 +54,7 @@ expression: doc
       "email": "juha7kukkonen@gmail.com",
       "name": "Juha Kukkonen"
     },
-    "description": "Code generation implementation for utoipa",
+    "description": "Code generation implementation for utoipa (meteroid-oss fork of utoipa-gen)",
     "license": {
       "identifier": "MIT OR Apache-2.0",
       "name": "MIT OR Apache-2.0"
