@@ -9,7 +9,7 @@ name: Publish crates
 #      merge to the default branch. The versions published come from Cargo.toml,
 #      not from the tag name.
 #   2. GitHub -> Releases -> Draft a new release -> choose a tag matching the
-#      meteroid-utoipa version (e.g. v5.6.0, created on publish) -> Publish.
+#      meteroid-utoipa version (e.g. v6.0.0, created on publish) -> Publish.
 #
 # The tag is only a trigger: each crate whose version is already on crates.io is
 # skipped, so only the crates you bumped are published, and re-running a failed
